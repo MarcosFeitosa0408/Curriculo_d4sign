@@ -141,3 +141,97 @@ doc = SimpleDocTemplate(
 doc.build(elements)
 
 file_path
+
+
+Marcos Feitosa
+📍 São Paulo – SP
+📞 (11) 95224-7141
+📧 marcosfeitosa.analista@gmail.com
+🔗 LinkedIn
+https://linkedin.com/in/marcosfeitosa-analista
+💻 GitHub
+https://github.com/MarcosFeitosa0408
+🌐 Portfólio
+https://marcosfeitosa0408.github.io/site-analista-dados/
+📈 Plataforma de análise
+https://cosmicdata-reywmdpy.manus.space/
+
+Resumo Profissional
+Profissional em transição para a área de Análise de Dados e Produto, com formação em Análise e Desenvolvimento de Sistemas e atualmente cursando MBA.
+Possuo experiência prática em análise de dados, construção de dashboards, organização de bases de dados e geração de insights para apoiar decisões estratégicas.
+Tenho forte mentalidade analítica, facilidade em interpretar dados e transformar informações em soluções digitais orientadas à experiência do usuário.
+Busco atuar como Analista de Produto Júnior ou Analista de Dados Júnior, contribuindo com análise de métricas, interpretação de dados e melhoria contínua de produtos digitais.
+
+Projetos e Experiência Prática
+Experiência prática em tratamento, organização e análise de dados, criação de dashboards interativos e construção de indicadores estratégicos para apoiar decisões de negócio.
+
+Projetos de Análise de Dados e Dashboards
+Desenvolvimento de dashboards interativos para análise de indicadores e apoio à tomada de decisão.
+Atividades realizadas
+• Tratamento e padronização de dados
+• Limpeza e organização de datasets
+• Criação de métricas e indicadores (KPIs)
+• Construção de dashboards analíticos
+• Análise de desempenho e identificação de padrões
+• Organização de dados para visualização
+Ferramentas utilizadas
+Power BI • Excel • SQL • Python
+
+Projeto Freelance — Desenvolvimento Web
+Desenvolvimento de aplicação web utilizando tecnologias modernas.
+Atividades realizadas
+• Criação de interface web
+• Integração de dados
+• Desenvolvimento front-end e back-end
+• Organização de código em repositórios Git
+Tecnologias utilizadas
+HTML • CSS • JavaScript • React • Node.js
+
+Competências Principais
+Análise de Dados
+• Excel Avançado
+• Power BI
+• SQL / T-SQL
+• Python para análise de dados
+• Limpeza e transformação de dados
+• Análise exploratória de dados
+Produto e Negócio
+• Análise de métricas
+• Interpretação de dashboards
+• Levantamento de requisitos
+• Estruturação de dados para tomada de decisão
+Tecnologia
+• HTML
+• CSS
+• JavaScript
+• React
+• Node.js
+• Git / GitHub
+
+Portfólio de Projetos
+📊 Dashboard e Projetos de Dados
+https://marcosfeitosa0408.github.io/site-analista-dados/
+📈 Plataforma de Análise de Dados
+https://cosmicdata-reywmdpy.manus.space/
+💻 Repositórios
+https://github.com/MarcosFeitosa0408
+
+Formação Acadêmica
+🎓 Análise e Desenvolvimento de Sistemas — Concluído
+🎓 MBA — em andamento
+
+Certificações e Cursos
+• Inteligência Artificial aplicada a dados
+• Preditiva — Data Analytic
+• Fundamentos de Engenharia de Dados
+• Business Intelligence com Power BI
+• Excel para Análise de Dados
+• Data Science Academy — Análise de Dados
+
+Diferenciais
+✔ Mentalidade analítica orientada a dados
+✔ Capacidade de transformar dados em insights de negócio
+✔ Experiência prática com dashboards e análise de dados
+✔ Facilidade em aprender novas tecnologias
+✔ Comprometimento com aprendizado contínuo
+
